@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's the Weather?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="weather-form">
+        <input type="text" id="city-input" placeholder="Enter City" autocomplete="off">
+        <button type="submit" id="city-submit">Fetch Weather!</button>
+    </form>
+
+    <div id="weather-card">
+        <h1 id="display-city">City Name</h1>
+        <p id="display-temperature">--°C</p>
+        <p id="display-status">Weather Status</p>
+        <p id="display-humidity">Humidity: --%</p>
+        <p id="display-wind">Wind Speed: --km/h</p>
+        <p id="display-wind-direction">Wind Direction: --</p>
+        <p id="display-emoji">🌍</p>
+        <p id="display-error"></p>
+    </div>
+
+    <footer>
+        <p style="font-weight: bold">Made by Muhammad Rafie!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

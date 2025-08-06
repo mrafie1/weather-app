@@ -1,0 +1,92 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    
+}
+
+#city-input {
+    margin: 10px;
+    font-size: 2rem;
+    width: 30%;
+    font-weight: bold;
+    padding: 10px;
+}
+
+#city-submit {
+    margin: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    background-color: #45E458;
+    transition: transform 0.3s ease-in-out;
+}
+
+#city-submit:hover {
+    transform: scale(1.1);
+}
+
+#weather-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 300px;
+
+    border: black 2px solid;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px;
+    margin: 30px;
+    padding: 10px;
+
+    color: #111; 
+    background: rgba(255, 255, 255, 0.15);
+}
+
+#weather-form {
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#display-city {
+    font-size: 40px;
+    margin: 0px;
+}
+
+#display-temperature {
+    margin: 0px;
+    font-size: 96px;
+}
+
+#display-status {
+    margin: 0px;
+    font-size: 32px;
+}
+
+#display-humidity {
+    margin: 0px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+#display-wind {
+    margin: 0px;
+    font-size: 16px;
+}
+
+#display-wind-direction {
+    margin: 0px;
+    font-size: 16px;
+}
+
+#display-emoji {
+    margin: 0px;
+    font-size: 120px;
+}
+
+#display-error {
+    margin: 0px;
+    font-size: 30px;
+}
